@@ -21,19 +21,7 @@ npm install @robertoattanasio/icons
 
 ## Usage
 
-```tsx
-import { IconR } from "@robertoattanasio/icons";
-
-<IconR width={48} className="text-primary" />;
-```
-
-Every icon takes the props of an `<svg>` and a `title`, used as its accessible name.
-
-| Icon          | Mark        |
-| ------------- | ----------- |
-| `IconMargo`   | margo-ui    |
-| `IconR`       | my monogram |
-| `IconStealer` | stealer     |
+Import the icons you need from `@robertoattanasio/icons`. Every icon takes the props of an `<svg>` and a `title`, used as its accessible name.
 
 ## Scripts
 
