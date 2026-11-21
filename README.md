@@ -1,10 +1,9 @@
 # @robertoattanasio/icons
 
 My own marks as SVG components that follow `currentColor`.
-
 Private package, published on GitHub Packages.
 
-## Install
+## Installation
 
 The `@robertoattanasio` scope is served by GitHub Packages. Set it once per machine in `~/.npmrc`, with a GitHub token that has the `read:packages` scope:
 
@@ -19,28 +18,12 @@ Then install it:
 npm install @robertoattanasio/icons
 ```
 
-## Usage
+## API
 
-Import the icons you need from `@robertoattanasio/icons`. Every icon takes the props of an `<svg>` and a `title`, used as its accessible name.
+- [IconR](./docs/icon-r.md)
+- [IconMargo](./docs/icon-margo.md)
+- [IconStealer](./docs/icon-stealer.md)
 
 ## Scripts
 
-| Script                  | Description                             |
-| ----------------------- | --------------------------------------- |
-| `npm run dev`           | Recompile on every change               |
-| `npm run build`         | Compile `src` into `dist`               |
-| `npm run ts:check`      | Type-check the package                  |
-| `npm run build:release` | Check, build, publish and push the tags |
-
-## Releasing
-
-```sh
-npx changeset
-npx changeset version
-git commit -am "Release x.y.z"
-npm run build:release
-```
-
-`npx changeset` describes the change, `npx changeset version` applies it to the version and the changelog.
-
-Publishing needs the token in `~/.npmrc` to have the `write:packages` scope.
+See [docs/scripts.md](./docs/scripts.md).
