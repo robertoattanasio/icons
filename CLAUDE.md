@@ -14,8 +14,8 @@ Read the relevant doc before changing the package. When the package changes, upd
 ```
 src/
   index.ts
-  components/<name_snake_case>/<name_snake_case>.tsx
-  components/<name_snake_case>/type.ts
+  components/<name-kebab-case>/<name-kebab-case>.tsx
+  components/<name-kebab-case>/type.ts
 docs/
   <name-kebab-case>.md
 ```
