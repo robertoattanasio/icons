@@ -1,0 +1,49 @@
+{
+  "name": "@robertoattanasio/icons",
+  "version": "0.1.0",
+  "description": "My own marks as SVG components that follow currentColor.",
+  "license": "MIT",
+  "author": "Roberto Attanasio",
+  "homepage": "https://github.com/robertoattanasio/icons#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robertoattanasio/icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/robertoattanasio/icons/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "index.ts",
+    "src"
+  ],
+  "workspaces": [
+    "."
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "tools dev",
+    "build": "tools build",
+    "ts:check": "tools check",
+    "build:release": "tools release"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@robertoattanasio/tools": "^0.2.0",
+    "@types/react": "^19.2.14"
+  }
+}
