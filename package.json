@@ -36,8 +36,7 @@
   "scripts": {
     "dev": "tools dev",
     "build": "tools build",
-    "ts:check": "tools check",
-    "build:release": "tools release"
+    "ts:check": "tools check"
   },
   "peerDependencies": {
     "react": "^19.0.0"
