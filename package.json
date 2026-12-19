@@ -1,7 +1,7 @@
 {
   "name": "@robertoattanasio/icons",
   "version": "0.1.1",
-  "description": "My own marks as SVG components that follow currentColor.",
+  "description": "Roberto Attanasio's marks as SVG components that follow currentColor.",
   "license": "MIT",
   "author": "Roberto Attanasio",
   "homepage": "https://github.com/robertoattanasio/icons#readme",
@@ -34,15 +34,21 @@
     "access": "public"
   },
   "scripts": {
-    "dev": "tools dev",
-    "build": "tools build",
-    "ts:check": "tools check"
+    "build": "rm -rf dist && tsc",
+    "clean": "tools clean",
+    "dev": "tsc --watch --preserveWatchOutput",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prettier": "prettier --write .",
+    "prettier:check": "prettier --check .",
+    "ts:check": "tsc --noEmit"
   },
+  "prettier": "@robertoattanasio/tools/prettier",
   "peerDependencies": {
     "react": "^19.0.0"
   },
   "devDependencies": {
-    "@robertoattanasio/tools": "^0.2.0",
+    "@robertoattanasio/tools": "^0.4.0",
     "@types/react": "^19.2.14"
   }
 }

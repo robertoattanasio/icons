@@ -1,6 +1,6 @@
 # @robertoattanasio/icons
 
-My own marks as SVG components that follow `currentColor`.
+Roberto Attanasio's marks as SVG components that follow `currentColor`.
 
 ## Installation
 
