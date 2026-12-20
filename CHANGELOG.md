@@ -1,5 +1,10 @@
 # @robertoattanasio/icons
 
+## 0.1.2
+### Patch Changes
+
+- ff0e055: Docs: the rules for agents move to `AGENTS.md`, and the README links the contributing guide.
+
 ## 0.1.1
 ### Patch Changes
 
