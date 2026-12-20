@@ -17,13 +17,13 @@ Types: `IconRProps`, `IconROwnProps`.
 
 ## Behavior
 
-- Renders an `<svg>` with `role="img"`, `fill="currentColor"` and `width={32}`. The height follows the aspect ratio of the `viewBox`.
+- Renders an `<svg>` with `role="img"`, `fill="currentColor"` and `width={24}`, on a 24×24 `viewBox` with a margin of 2 around the mark, so it sits level with the icons of a set such as Lucide.
 - Takes the color of the text around it.
 - Any prop, `width` and `fill` included, overrides the default.
 
 ## Example
 
 ```tsx
-<IconR width={24} style={{ color: "white" }} />
+<IconR style={{ color: "white" }} />
 <IconR width={64} title="Home" />
 ```

@@ -15,13 +15,16 @@ src/
   icon-<mark>.type.ts    its props
 docs/
   icon-<mark>.md
+playground/              the icons on a page, light and dark: npm run playground
+  components/
+    icon-<mark>-demo.tsx
 ```
 
 ## Conventions
 
 - One icon per file, named `Icon<Mark>`.
 - `icon-<mark>.type.ts` exports `Icon<Mark>OwnProps` (`title`) and `Icon<Mark>Props` (SVG props without the own ones, plus the own ones).
-- Every icon renders an `<svg>` with `viewBox` cropped to the mark, `width={32}`, `role="img"`, `aria-label={title}`, `fill="currentColor"`, then `{...rest}`.
+- Every icon renders an `<svg>` with `viewBox="0 0 24 24"` and a margin of 2 around the mark, `width={24}`, `role="img"`, `aria-label={title}`, `fill="currentColor"`, then `{...rest}`.
 - `title` defaults to the name of the mark.
 - No dependencies.
 
@@ -31,4 +34,5 @@ docs/
 2. Export it, and its types, from `index.ts`.
 3. `docs/icon-<mark>.md`, same layout as the others.
 4. Link it under API in `README.md`.
-5. `npm run ts:check`.
+5. `playground/components/icon-<mark>-demo.tsx`, rendered in `playground/playground.tsx`.
+6. `npm run ts:check`.
