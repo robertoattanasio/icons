@@ -40,7 +40,6 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "playground": "vite playground",
-    "prepare": "npm run build",
     "prettier": "prettier --write .",
     "prettier:check": "prettier --check .",
     "ts:check": "tsc --noEmit"
