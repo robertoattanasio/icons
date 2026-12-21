@@ -15,9 +15,6 @@ src/
   icon-<mark>.type.ts    its props
 docs/
   icon-<mark>.md
-playground/              the icons on a page, light and dark: npm run playground
-  components/
-    icon-<mark>-demo.tsx
 ```
 
 ## Conventions
@@ -34,5 +31,4 @@ playground/              the icons on a page, light and dark: npm run playground
 2. Export it, and its types, from `index.ts`.
 3. `docs/icon-<mark>.md`, same layout as the others.
 4. Link it under API in `README.md`.
-5. `playground/components/icon-<mark>-demo.tsx`, rendered in `playground/playground.tsx`.
-6. `npm run ts:check`.
+5. `npm run ts:check`.
