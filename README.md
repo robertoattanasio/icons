@@ -11,8 +11,6 @@ npm install @robertoattanasio/icons
 ## API
 
 - [IconR](./docs/icon-r.md)
-- [IconMargo](./docs/icon-margo.md)
-- [IconStealer](./docs/icon-stealer.md)
 
 ## Contributing
 

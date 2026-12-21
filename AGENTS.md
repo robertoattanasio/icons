@@ -21,7 +21,7 @@ docs/
 
 - One icon per file, named `Icon<Mark>`.
 - `icon-<mark>.type.ts` exports `Icon<Mark>OwnProps` (`title`) and `Icon<Mark>Props` (SVG props without the own ones, plus the own ones).
-- Every icon renders an `<svg>` with `viewBox` cropped to the mark, `width={32}`, `role="img"`, `aria-label={title}`, `fill="currentColor"`, then `{...rest}`.
+- Every icon renders an `<svg>` with `viewBox="0 0 24 24"` and a margin of 2 around the mark, `width={24}`, `role="img"`, `aria-label={title}`, `fill="currentColor"`, then `{...rest}`.
 - `title` defaults to the name of the mark.
 - No dependencies.
 
